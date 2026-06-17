@@ -4,6 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NETLAND.id - Core Billing System v2.3</title>
+    
+    <script>
+        // ========================================================
+        // SISTEM KEAMANAN LOGIN GATEWAY (FRONT-END)
+        // ========================================================
+        function jalankanProteksi() {
+            const usernameBenar = "lisjo"; 
+            const passwordBenar = "A11110000";
+
+            let userIn = prompt("🔒 AKUN DIKUNCI!\nMasukkan Username :");
+            
+            // Jika menekan cancel atau dikosongkan
+            if (userIn === null || userIn.trim() === "") {
+                window.location.href = "https://google.com";
+                return;
+            }
+
+            let passIn = prompt("🔑 Masukkan Password :");
+            
+            if (passIn === null || passIn.trim() === "") {
+                window.location.href = "https://google.com";
+                return;
+            }
+
+            // Validasi kecocokan data login
+            if (userIn === usernameBenar && passIn === passwordBenar) {
+                alert("✔ Login Berhasil! Membuka Core Billing System...");
+            } else {
+                alert("❌ Username atau Password SALAH! Anda tidak memiliki hak akses.");
+                window.location.href = "https://google.com"; // Melempar user keluar
+            }
+        }
+        
+        // Langsung eksekusi sistem keamanan sebelum HTML di bawah sempat dirender
+        jalankanProteksi();
+    </script>
+
+    <!-- Script bawaan aplikasi Anda sebelumnya -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans antialiased">
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETLAND.id - Core Billing System v2.3</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
